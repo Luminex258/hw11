@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <button onclick="multiply(4)" style="background: #f0b3e8; border-radius: 19px; height: 100px; width: 200px; font-size: larger; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"><b><i>Click me!!</i></b></button>
+        <p id="result" style="font-size: x-large;"></p>
+        <script>
+            function multiply(a,b){
+                if(b=== undefined){
+                    alert("The b's value is undefined.")
+                    b=5;
+                }
+                var result=a*b;
+                document.getElementById("result").innerHTML=result;
+            }
+        </script>
+    </body>
+</html>
